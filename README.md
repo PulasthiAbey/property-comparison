@@ -8,6 +8,12 @@ persistence.
 
 ---
 
+## Public URL
+
+> 👉 <https://property-comparison-32phxahfe-pulas-projects-b8141bfa.vercel.app/>
+
+---
+
 ## 🚀 Getting Started
 
 Follow these steps to get the app running locally.
@@ -17,7 +23,7 @@ Follow these steps to get the app running locally.
 ### 1️⃣ Clone the Repository
 
 ```sh
-git clone <your-repo-url>
+git clone <git@github.com:PulasthiAbey/property-comparison.git>
 cd property-comparison
 ```
 
@@ -54,6 +60,8 @@ Your app is now live at:
   "urls": ["https://example.com/prop1", "https://example.com/prop2"]
 }
 ```
+
+> Copy each URL individually and paste them in the input fields in the form itself
 
 #### **Response Example**
 
@@ -118,15 +126,17 @@ real backend.
 
 ### **Home -- Saved Comparisons**
 
-[ insert screenshot here ]
+![Saved Comparisons Screenshot](/public/screenshots/HomePage.png)
 
 ### **New Comparison Form**
 
-[ insert screenshot here ]
+![New Comparison Screenshot](/public/screenshots/FormView1.png)
+![New Comparison Screenshot](/public/screenshots/FormView2.png)
+![New Comparison Screenshot](/public/screenshots/FormView3.png)
 
 ### **Comparison View**
 
-[ insert screenshot here ]
+![Comparison View Screenshot](/public/screenshots/DetailView1.png)
 
 ---
 
@@ -167,11 +177,6 @@ Or via browser DevTools → Application → LocalStorage.
 
 ## 📄 License
 
-MIT License © Your Name
+MIT License © Pulasthi Aberathne
 
 ---
-
-## 🎉 Enjoy the Project
-
-If you need extra setup scripts, Docker support, or architectural
-enhancements --- just ask!

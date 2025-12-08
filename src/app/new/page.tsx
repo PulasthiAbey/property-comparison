@@ -117,7 +117,7 @@ export default function NewComparisonPage() {
           <button
             type='button'
             onClick={addField}
-            className='text-xs text-blue-600 underline'
+            className='text-xs text-blue-600 underline mr-10'
           >
             + Add another URL
           </button>
