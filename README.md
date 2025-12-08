@@ -140,18 +140,6 @@ real backend.
 
 ---
 
-## ☁️ Deployment Guide (Vercel)
-
-1. Go to <https://vercel.com/signup\>
-2. Click **New Project**\
-3. Import your GitHub repo\
-4. Vercel auto-detects Next.js\
-5. Click **Deploy**\
-6. Your API route `/api/compare-properties` becomes a serverless
-   function 🎉
-
----
-
 ## 🧼 Resetting Data
 
 The app stores comparison sessions in **localStorage**.
