@@ -1,36 +1,177 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏡 Property Comparison App
 
-## Getting Started
+A simple, interactive, and modular **Next.js application** designed to
+compare real estate properties based on key metrics, performance
+indicators, and AI‑style insights. This project demonstrates clean
+architecture, API mocking, reusable components, and localStorage data
+persistence.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Getting Started
+
+Follow these steps to get the app running locally.
+
+---
+
+### 1️⃣ Clone the Repository
+
+```sh
+git clone <your-repo-url>
+cd property-comparison
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 2️⃣ Install Dependencies
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```sh
+npm install
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+### 3️⃣ Run the Development Server
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```sh
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Your app is now live at:
 
-## Deploy on Vercel
+👉 <http://localhost:3000>
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🧪 API Documentation
+
+### **POST /api/compare-properties**
+
+#### **Request Body**
+
+```json
+{
+  "urls": ["https://example.com/prop1", "https://example.com/prop2"]
+}
+```
+
+#### **Response Example**
+
+```json
+{
+  "properties": [
+    {
+      "id": "123",
+      "url": "...",
+      "address": "...",
+      "price": 650000,
+      "bedrooms": 3,
+      "metrics": {
+        "equityGrowth": 80,
+        "rentalYield": 6,
+        "developmentPotential": 72,
+        "demandVsSupply": 90,
+        "vacancyRisk": 12
+      },
+      "overallScore": 87,
+      "aiInsight": "This property has strong long-term growth potential..."
+    }
+  ]
+}
+```
+
+---
+
+## 🧠 How It Works (Architecture Overview)
+
+### 1. User enters property URLs
+
+### 2. Frontend sends them to `/api/compare-properties`
+
+### 3. Mock API generates property data + metrics
+
+### 4. Comparison saved in **localStorage**
+
+### 5. UI renders tables, charts, and insights
+
+This makes the app **fully client-side persistent** without needing a
+real backend.
+
+---
+
+## 📂 Folder Structure
+
+```py
+    /src
+      /pages
+        index.tsx               // Saved comparisons
+        new.tsx                 // New comparison form
+        /comparison/[id].tsx    // Comparison details
+        /api/compare-properties // Mock API
+      /components               // UI components
+      /lib                      // Helpers, mock generators, types
+```
+
+---
+
+## 🖼 Screenshots (Replace with real images)
+
+### **Home -- Saved Comparisons**
+
+[ insert screenshot here ]
+
+### **New Comparison Form**
+
+[ insert screenshot here ]
+
+### **Comparison View**
+
+[ insert screenshot here ]
+
+---
+
+## ☁️ Deployment Guide (Vercel)
+
+1. Go to <https://vercel.com/signup\>
+2. Click **New Project**\
+3. Import your GitHub repo\
+4. Vercel auto-detects Next.js\
+5. Click **Deploy**\
+6. Your API route `/api/compare-properties` becomes a serverless
+   function 🎉
+
+---
+
+## 🧼 Resetting Data
+
+The app stores comparison sessions in **localStorage**.
+
+To clear:
+
+```js
+localStorage.removeItem("property-comparisons");
+```
+
+Or via browser DevTools → Application → LocalStorage.
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repo\
+2. Create a feature branch\
+3. Commit your improvements\
+4. Open a pull request
+
+---
+
+## 📄 License
+
+MIT License © Your Name
+
+---
+
+## 🎉 Enjoy the Project
+
+If you need extra setup scripts, Docker support, or architectural
+enhancements --- just ask!
