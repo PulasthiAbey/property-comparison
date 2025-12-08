@@ -10,7 +10,7 @@ persistence.
 
 ## Public URL
 
-> 👉 <https://property-comparison-32phxahfe-pulas-projects-b8141bfa.vercel.app/>
+> 👉 <https://property-comparison-1n0n00gd3-dev-tools-b8141bfa.vercel.app/>
 
 ---
 
